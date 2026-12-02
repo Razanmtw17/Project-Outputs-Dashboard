@@ -6,10 +6,18 @@ I built this Arabic, right-to-left dashboard during the practical training phase
 
 ![Dashboard preview](assets/dashboard_preview.png)
 
-## Run locally
+## Excel edition
+
+The Excel workbook provides another way to explore the same synthetic data used in the web dashboard.
+
+[Download the Excel workbook](assets/synthetic_regional_dashboard.xlsx?raw=true)
+
+![Preview of the Excel dashboard](assets/excel_dashboard_preview.png)
+
+## Run the web edition locally
 
 Clone or download this repository, then open [`index.html`](index.html) in a browser. The report data is bundled in the HTML. An internet connection loads Chart.js, its data labels plugin, and the Tajawal font.
 
 ## Data and source
 
-The portfolio demo uses synthetic data. This repository contains the same HTML export as the [original portfolio dashboard](https://github.com/Razanmtw17/razan-data-portfolio/tree/main/dashboard). The portfolio also offers an Excel reporting version with its own preview and download.
+The portfolio demo uses synthetic data. This repository contains the same HTML export as the [original portfolio dashboard](https://github.com/Razanmtw17/razan-data-portfolio/tree/main/dashboard).
