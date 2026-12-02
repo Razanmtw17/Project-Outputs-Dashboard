@@ -1,6 +1,6 @@
 # Nationwide Project Outputs Dashboard
 
-An Arabic, right-to-left dashboard for exploring approved and completed project outputs across 13 regions of Saudi Arabia. It brings together KPI cards, geographic views, timelines, and regional drill-downs with filters for tracks and entities.
+I built this Arabic, right-to-left dashboard during the practical training phase of a Graduate Development Program. It was designed to track outputs planned for launch across all 13 regions of Saudi Arabia and follow their progress. The dashboard brings together KPI cards, geographic views, timelines, and regional drill-downs with filters for tracks and entities. The public demo uses synthetic data.
 
 [Open the live dashboard](https://razanmtw17.github.io/razan-data-portfolio/dashboard/index.html) · [Read the portfolio case study](https://razanmtw17.github.io/razan-data-portfolio/#dashboard)
 
